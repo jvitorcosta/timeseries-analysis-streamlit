@@ -75,7 +75,7 @@ plotly==7.1.0
     # via timeseries-analysis-streamlit
 protobuf==7.36.2
     # via streamlit
-pyarrow==26.0.0
+pyarrow==26.0.1
     # via streamlit
 pydeck==0.9.3
     # via streamlit
